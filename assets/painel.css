@@ -1,0 +1,152 @@
+
+
+
+
+* {
+  box-sizing: border-box;
+  font-family: Arial, Helvetica, sans-serif;
+}
+
+body {
+
+  margin: 0;
+  background: #f1f5f9;
+  padding: 15px;
+}
+
+/* TÍTULO */
+h1 {
+  text-align: center;
+  color: #1e293b;
+  margin-bottom: 25px;
+}
+
+/* CONTAINER CENTRAL */
+.container {
+  max-width: 900px;
+  margin: auto;
+}
+
+/* BOX */
+.box {
+  background: #ffffff;
+  border-radius: 10px;
+  padding: 20px;
+  margin-bottom: 25px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+}
+
+.box h2 {
+  margin-top: 0;
+  font-size: 18px;
+  color: #0f172a;
+  margin-bottom: 15px;
+}
+
+/* FORMULÁRIOS */
+input,
+select,
+button {
+  width: 100%;
+  padding: 12px;
+  margin-top: 10px;
+  border-radius: 6px;
+  border: 1px solid #cbd5f5;
+  font-size: 15px;
+}
+
+/* MAIS ESPAÇO ENTRE INPUTS */
+.form-coleta input {
+  margin-bottom: 14px;
+}
+
+/* BOTÕES */
+button {
+  background: #2563eb;
+  color: #fff;
+  border: none;
+  cursor: pointer;
+  font-weight: bold;
+  margin-top: 18px;
+}
+
+button:hover {
+  background: #1d4ed8;
+}
+
+/* ENTREGA */
+.entrega {
+  border-left: 5px solid #2563eb;
+  padding: 14px;
+  margin-bottom: 20px;
+  background: #f8fafc;
+  border-radius: 8px;
+}
+
+/* 🔥 LINHA DIVISÓRIA ENTRE ENTREGAS */
+.entrega + .entrega {
+  border-top: 4px solid #fb923c;
+  padding-top: 22px;
+}
+
+/* STATUS CORES */
+.status-coletado {
+  border-left-color: #eab308;
+}
+
+.status-em_rota {
+  border-left-color: #2563eb;
+}
+
+.status-entregue {
+  border-left-color: #16a34a;
+}
+
+/* LINKS MAPS */
+.maps {
+  display: inline-block;
+  margin-top: 8px;
+  color: #2563eb;
+  text-decoration: none;
+  font-weight: bold;
+}
+
+.maps:hover {
+  text-decoration: underline;
+}
+
+/* FORM STATUS */
+.form-status {
+  margin-top: 14px;
+}
+
+/* MOBILE */
+@media (max-width: 600px) {
+  body {
+    padding: 10px;
+  }
+
+  h1 {
+    font-size: 20px;
+  }
+
+  .box {
+    padding: 15px;
+  }
+
+  .box h2 {
+    font-size: 16px;
+  }
+
+  input,
+  select,
+  button {
+    font-size: 16px;
+  }
+
+  .entrega {
+    font-size: 15px;
+  }
+}
+
+

@@ -1,0 +1,860 @@
+{
+    "REG612827BR": {
+        "destinatario": "souza",
+        "telefone": "44999995767",
+        "status": "coletado",
+        "lat": null,
+        "lng": null,
+        "historico": [
+            {
+                "data": "16/12/2025 20:16",
+                "titulo": "Coletado",
+                "descricao": "Mercadoria coletada"
+            }
+        ]
+    },
+    "REG774583BR": {
+        "destinatario": null,
+        "telefone": null,
+        "status": "coletado",
+        "lat": null,
+        "lng": null,
+        "historico": [
+            {
+                "data": "16/12/2025 20:23",
+                "titulo": "Coletado",
+                "descricao": "Mercadoria coletada"
+            }
+        ]
+    },
+    "REG331633BR": {
+        "destinatario": null,
+        "telefone": null,
+        "status": "coletado",
+        "lat": null,
+        "lng": null,
+        "historico": [
+            {
+                "data": "16/12/2025 20:24",
+                "titulo": "Coletado",
+                "descricao": "Mercadoria coletada"
+            }
+        ]
+    },
+    "REG558229BR": {
+        "destinatario": null,
+        "telefone": null,
+        "status": "coletado",
+        "lat": null,
+        "lng": null,
+        "historico": [
+            {
+                "data": "16/12/2025 20:49",
+                "titulo": "Coletado",
+                "descricao": "Mercadoria coletada"
+            }
+        ]
+    },
+    "REG354779BR": {
+        "destinatario": "RICARDO APARECIDO DE SOUZA",
+        "telefone": "44999995767",
+        "status": "entregue",
+        "lat": -23.3828,
+        "lng": -51.9419,
+        "historico": [
+            {
+                "data": "16/12/2025 20:54",
+                "titulo": "Coletado",
+                "descricao": "Mercadoria coletada"
+            },
+            {
+                "data": "16/12/2025 20:57",
+                "titulo": "Em_rota",
+                "descricao": "Status alterado para em_rota"
+            },
+            {
+                "data": "16/12/2025 20:57",
+                "titulo": "Entregue",
+                "descricao": "Status alterado para entregue"
+            }
+        ]
+    },
+    "REG120534BR": {
+        "destinatario": "ALESSANDRO ANTONIO BETTIO",
+        "telefone": "44999995767",
+        "status": "entregue",
+        "lat": -23.3828,
+        "lng": -51.9419,
+        "historico": [
+            {
+                "data": "16/12/2025 23:05",
+                "titulo": "Coletado",
+                "descricao": "Mercadoria coletada"
+            },
+            {
+                "data": "16/12/2025 23:11",
+                "titulo": "Em_rota",
+                "descricao": "Status alterado para em_rota"
+            },
+            {
+                "data": "16/12/2025 23:14",
+                "titulo": "Entregue",
+                "descricao": "Status alterado para entregue"
+            }
+        ]
+    },
+    "REG692454BR": {
+        "destinatario": "FATIMA",
+        "telefone": "44999995767",
+        "status": "entregue",
+        "lat": -23.4362848,
+        "lng": -51.8832915,
+        "historico": [
+            {
+                "data": "16/12/2025 23:18",
+                "titulo": "Coletado",
+                "descricao": "Mercadoria coletada"
+            },
+            {
+                "data": "16/12/2025 23:20",
+                "titulo": "Em_rota",
+                "descricao": "Status alterado para em_rota"
+            },
+            {
+                "data": "16/12/2025 23:20",
+                "titulo": "Entregue",
+                "descricao": "Status alterado para entregue"
+            }
+        ]
+    },
+    "REG407317BR": {
+        "destinatario": "maria",
+        "telefone": "44999995767",
+        "status": "em_rota",
+        "lat": -23.3897984,
+        "lng": -51.9503872,
+        "historico": [
+            {
+                "data": "17/12/2025 15:15",
+                "titulo": "Coletado",
+                "descricao": "Mercadoria coletada"
+            },
+            {
+                "data": "17/12/2025 15:18",
+                "titulo": "Em_rota",
+                "descricao": "Status alterado para em_rota"
+            },
+            {
+                "data": "17/12/2025 15:18",
+                "titulo": "Em_rota",
+                "descricao": "Status alterado para em_rota"
+            },
+            {
+                "data": "17/12/2025 15:18",
+                "titulo": "Em_rota",
+                "descricao": "Status alterado para em_rota"
+            },
+            {
+                "data": "17/12/2025 19:01",
+                "titulo": "Localização atualizada",
+                "descricao": "GPS do entregador atualizado"
+            },
+            {
+                "data": "17/12/2025 19:02",
+                "titulo": "Localização atualizada",
+                "descricao": "GPS do entregador atualizado"
+            }
+        ]
+    },
+    "REG143112BR": {
+        "destinatario": null,
+        "telefone": null,
+        "status": "coletado",
+        "lat": null,
+        "lng": null,
+        "historico": [
+            {
+                "data": "17/12/2025 15:16",
+                "titulo": "Coletado",
+                "descricao": "Mercadoria coletada"
+            }
+        ]
+    },
+    "REG250381BR": {
+        "destinatario": "ANDREIA",
+        "telefone": "44999995767",
+        "status": "coletado",
+        "lat": null,
+        "lng": null,
+        "historico": [
+            {
+                "data": "17/12/2025 21:22",
+                "titulo": "Coletado",
+                "descricao": "Entrega coletada pelo entregador"
+            }
+        ]
+    },
+    "REG574710BR": {
+        "destinatario": "PAULA",
+        "telefone": "44999995767",
+        "status": "coletado",
+        "lat": null,
+        "lng": null,
+        "historico": [
+            {
+                "data": "17/12/2025 21:49",
+                "titulo": "Coletado",
+                "descricao": "Coleta realizada com sucesso"
+            }
+        ]
+    },
+    "REG629899BR": {
+        "destinatario": "JESSICA",
+        "telefone": "44999995767",
+        "status": "coletado",
+        "lat": -23.3897984,
+        "lng": -51.9503872,
+        "historico": [
+            {
+                "data": "19/12/2025 18:38",
+                "titulo": "Coletado",
+                "descricao": "Coleta realizada com sucesso"
+            },
+            {
+                "data": "19/12/2025 18:43",
+                "titulo": "Em rota",
+                "descricao": "Entrega saiu para entrega"
+            },
+            {
+                "data": "19/12/2025 18:43",
+                "titulo": "Localização atualizada",
+                "descricao": "GPS do entregador atualizado"
+            },
+            {
+                "data": "19/12/2025 19:17",
+                "titulo": "Coletado",
+                "descricao": "Coleta realizada com sucesso"
+            }
+        ]
+    },
+    "REG270030BR": {
+        "destinatario": "Amanda",
+        "telefone": "44999995767",
+        "status": "em_rota",
+        "lat": null,
+        "lng": null,
+        "historico": [
+            {
+                "data": "19/12/2025 19:20",
+                "titulo": "Coletado",
+                "descricao": "Coleta realizada com sucesso"
+            },
+            {
+                "data": "19/12/2025 19:23",
+                "titulo": "Coletado",
+                "descricao": "Coleta realizada com sucesso"
+            },
+            {
+                "data": "19/12/2025 19:27",
+                "titulo": "Em rota",
+                "descricao": "Entrega saiu para entrega"
+            }
+        ]
+    },
+    "REG909680BR": {
+        "codigo": "REG909680BR",
+        "cliente": "SAMARA",
+        "telefone": "44999995767",
+        "endereco": "RUA EDEZIO DE ALMEIDA, 137 JD MONTE REI - MARINGÁ",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "19/12/2025 22:06",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "19/12/2025 22:29",
+                "status": "Em rota",
+                "descricao": "Entrega saiu para entrega"
+            },
+            {
+                "data": "19/12/2025 22:31",
+                "status": "Coletado",
+                "descricao": "Status atualizado"
+            },
+            {
+                "data": "19/12/2025 22:32",
+                "status": "Coletado",
+                "descricao": "Status atualizado"
+            },
+            {
+                "data": "19/12/2025 22:32",
+                "status": "Em rota",
+                "descricao": "Entrega saiu para entrega"
+            },
+            {
+                "data": "19/12/2025 22:44",
+                "status": "Em rota",
+                "descricao": "Entrega saiu para entrega"
+            },
+            {
+                "data": "19/12/2025 23:11",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG966812BR": {
+        "codigo": "REG966812BR",
+        "cliente": "SANDRO",
+        "telefone": "44999995767",
+        "endereco": "RUA EDEZIO DE ALMEIDA, 137 JD MONTE REI - MARINGÁ",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "19/12/2025 23:29",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "19/12/2025 23:31",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "19/12/2025 23:47",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG458946BR": {
+        "codigo": "REG458946BR",
+        "cliente": "CRIS",
+        "telefone": "44984244192",
+        "endereco": "Rua Olinto Mariano, 637",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "20/12/2025 13:19",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "20/12/2025 13:20",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "20/12/2025 13:26",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG295470BR": {
+        "codigo": "REG295470BR",
+        "cliente": "",
+        "telefone": "",
+        "endereco": "",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "20/12/2025 13:19",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "20/12/2025 13:20",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG721368BR": {
+        "codigo": "REG721368BR",
+        "cliente": "Cleuza Elite",
+        "telefone": "998413696",
+        "endereco": "Rua pioneiro Nazir Abrão, 1006",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "21/12/2025 13:18",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG633808BR": {
+        "codigo": "REG633808BR",
+        "cliente": "Cleuza Elite",
+        "telefone": "44998413696",
+        "endereco": "Rua pioneiro Nazir Abrão, 1006",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "21/12/2025 13:21",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "21/12/2025 13:23",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "21/12/2025 13:32",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG997229BR": {
+        "codigo": "REG997229BR",
+        "cliente": "Cliente",
+        "telefone": "44997451919",
+        "endereco": "Rua João Sabatini, 1393",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "21/12/2025 13:50",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "21/12/2025 13:52",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "21/12/2025 13:57",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG654700BR": {
+        "codigo": "REG654700BR",
+        "cliente": "VERCILENE",
+        "telefone": "44997528401",
+        "endereco": "Rua pioneiro Pedro Garcia",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "21/12/2025 14:13",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "21/12/2025 14:13",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "21/12/2025 14:20",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG712911BR": {
+        "codigo": "REG712911BR",
+        "cliente": "Ricardo",
+        "telefone": "44999995767",
+        "endereco": "Rua José deba, 68",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "22/12/2025 14:42",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG790956BR": {
+        "codigo": "REG790956BR",
+        "cliente": "TESTE",
+        "telefone": "44999995767",
+        "endereco": "AV JOSE COELHO,94",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "22/12/2025 15:44",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG239408BR": {
+        "codigo": "REG239408BR",
+        "cliente": "teste 01",
+        "telefone": "44999995767",
+        "endereco": "rua pioneiro jose coleho, 94",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "22/12/2025 15:52",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG182760BR": {
+        "codigo": "REG182760BR",
+        "cliente": "NENA",
+        "telefone": "44999717624",
+        "endereco": "Rua pioneiro Agenor Camargo, 1237",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "22/12/2025 15:57",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "22/12/2025 15:58",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "22/12/2025 16:01",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG404926BR": {
+        "codigo": "REG404926BR",
+        "cliente": "teste 04",
+        "telefone": "44999995767",
+        "endereco": "rua iguaçu, 67 vila esperança - Martingá-pr",
+        "status": "em_rota",
+        "historico": [
+            {
+                "data": "22/12/2025 16:18",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "22/12/2025 16:18",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            }
+        ]
+    },
+    "REG757317BR": {
+        "codigo": "REG757317BR",
+        "cliente": "LETÍCIA",
+        "telefone": "44997294700",
+        "endereco": "Rua dona Aziza Mariana Jorge, 303 A",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "22/12/2025 16:23",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "22/12/2025 16:24",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "22/12/2025 16:29",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG748689BR": {
+        "codigo": "REG748689BR",
+        "cliente": "Teste 05",
+        "telefone": "44999995767",
+        "endereco": "Rua pioneiro Nazir Abrão, 1006",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "22/12/2025 17:46",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "22/12/2025 17:46",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "22/12/2025 17:52",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "22/12/2025 17:52",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            },
+            {
+                "data": "22/12/2025 17:54",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG196880BR": {
+        "codigo": "REG196880BR",
+        "cliente": "TESTE 06",
+        "telefone": "44999995767",
+        "endereco": "Rua Marechal Deodoro, 820",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "22/12/2025 17:55",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG890453BR": {
+        "codigo": "REG890453BR",
+        "cliente": "Teste 07",
+        "telefone": "44999995767",
+        "endereco": "Rua pioneiro Nazir Abrão, 1006",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "22/12/2025 17:58",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG106475BR": {
+        "codigo": "REG106475BR",
+        "cliente": "Teste 08",
+        "telefone": "44999995767",
+        "endereco": "Av Dr Alexandre Rasgulaeff, 1345",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "22/12/2025 18:18",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "22/12/2025 18:19",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "22/12/2025 18:20",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG380188BR": {
+        "codigo": "REG380188BR",
+        "cliente": "Teste 09",
+        "telefone": "44999995767",
+        "endereco": "Av Pedro taques, 577",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "22/12/2025 18:22",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "22/12/2025 18:22",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "22/12/2025 18:25",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG324327BR": {
+        "codigo": "REG324327BR",
+        "cliente": "Reginaldo Aparecido de Souza",
+        "telefone": "44999995767",
+        "endereco": "Av doutor Alexandre Rasgulaeff, 2499",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "22/12/2025 18:58",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "22/12/2025 19:01",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "22/12/2025 19:03",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG520905BR": {
+        "codigo": "REG520905BR",
+        "cliente": "Ricardo",
+        "telefone": "44999995767",
+        "endereco": "Rua José deba, 68",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "22/12/2025 15:12",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG381522BR": {
+        "codigo": "REG381522BR",
+        "cliente": "joao",
+        "telefone": "44999995767",
+        "endereco": "rua jose dena, 68",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "22/12/2025 15:21",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG842610BR": {
+        "codigo": "REG842610BR",
+        "cliente": "maria",
+        "telefone": "44999995767",
+        "endereco": "rua jose dena 68",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "22/12/2025 15:31",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG884525BR": {
+        "codigo": "REG884525BR",
+        "cliente": "marcia",
+        "telefone": "44999995767",
+        "endereco": "rua pioneiro jose coelho, 94",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "22/12/2025 15:53",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG746073BR": {
+        "codigo": "REG746073BR",
+        "cliente": "REGINALDO DE SOUZA",
+        "telefone": "44999995767",
+        "endereco": "rua pioneiro jose coelho, 94",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "22/12/2025 16:17",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG791027BR": {
+        "codigo": "REG791027BR",
+        "cliente": "sandra",
+        "telefone": "44999995767",
+        "endereco": "rua pioneiro josé coleho, 94",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "22/12/2025 16:30",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "22/12/2025 16:33",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "22/12/2025 16:33",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG826234BR": {
+        "codigo": "REG826234BR",
+        "cliente": "NATÁLIA",
+        "telefone": "44991392339",
+        "endereco": "Rua Antônia do prado moreno,100",
+        "status": "entregue",
+        "historico": [
+            {
+                "data": "22/12/2025 19:51",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "22/12/2025 19:52",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "22/12/2025 19:58",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            },
+            {
+                "data": "22/12/2025 19:58",
+                "status": "Entregue",
+                "descricao": "Entrega concluída com sucesso"
+            }
+        ]
+    },
+    "REG477442BR": {
+        "codigo": "REG477442BR",
+        "cliente": "EDINEIS",
+        "telefone": "998838937",
+        "endereco": "Rua ébano, 51",
+        "status": "coletado",
+        "historico": [
+            {
+                "data": "23/12/2025 18:05",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            }
+        ]
+    },
+    "REG934061BR": {
+        "codigo": "REG934061BR",
+        "cliente": "EDINEIS",
+        "telefone": "44998838937",
+        "endereco": "Rua ébano, 51",
+        "status": "em_rota",
+        "historico": [
+            {
+                "data": "23/12/2025 18:06",
+                "status": "Coletado",
+                "descricao": "Coleta registrada com sucesso"
+            },
+            {
+                "data": "23/12/2025 18:06",
+                "status": "Em rota",
+                "descricao": "Saiu para entrega"
+            }
+        ]
+    }
+}
